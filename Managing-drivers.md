@@ -1,6 +1,6 @@
-## Adding and removing drivers.
+## Adding and removing drivers
 
-### Adding a driver:
+### Adding a driver
 
 > [`.add()`] returns the [Driver] object which can be used, for example, to assign driver's username in your database.
 
@@ -9,7 +9,7 @@ const driver = await tracksim.drivers.add("DRIVER-STEAM-ID-HERE");
 console.log(driver.username);
 ```
 
-### Removing a driver:
+### Removing a driver
 
 > [`.remove()`] returns `200` when succeed.
 
